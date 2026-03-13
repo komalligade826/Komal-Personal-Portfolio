@@ -1,1 +1,1 @@
-# Komal-Personal-Portfolio
+# Komal-portfolio-template
